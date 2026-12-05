@@ -107,7 +107,7 @@
       <label for="artist-search">Search artists</label>
       <input id="artist-search" class="form-control" type="search" placeholder="Type an artist name">
       <p>
-        This is a map of the top 50 country music stars according to Billboard. Hover over an icon to view their name, birthplace (or origin), and rank. Click on a star to visit their Wikipedia page. Birthplace information is according to Wikipedia.
+        This is a map of the top 50 country music stars according to Billboard. Hover over an icon to view their name, birthplace (or origin), and rank. Click on a star to visit their Wikipedia page. [...]
       </p>
       <a href="https://www.billboard.com/lists/best-country-singers/" target="_blank">View the Billboard List</a>
     </div>
@@ -172,7 +172,12 @@ var highlightedStarIcon = L.divIcon({
     iconAnchor: [8, 8]
 });
 
-Artists = L.geoJson.ajax("data.geojson",{
+// These files are in the same directory as index.html. The ./ prefix keeps
+// requests relative to the deployed site instead of the current URL path.
+var artistGeoJsonUrl = new URL("./data.geojson", window.location.href).toString();
+var statesGeoJsonUrl = new URL("./USStates.geojson", window.location.href).toString();
+
+Artists = L.geoJson.ajax(artistGeoJsonUrl,{
     attribution: 'Data: Billboard, Map: Ray McCloskey',
     pointToLayer: function (feature, x){
       var marker = L.marker(x, { icon: starIcon });
@@ -201,8 +206,7 @@ function updateArtistHighlight() {
 }
 artistSearch.addEventListener('input', updateArtistHighlight);
 
-States = L.geoJson.ajax("USStates.geojson",{
-  
+States = L.geoJson.ajax(statesGeoJsonUrl,{
     style: styleState
 });
 Artists.on('data:loaded', function () {
