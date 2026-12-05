@@ -172,7 +172,7 @@ var highlightedStarIcon = L.divIcon({
     iconAnchor: [8, 8]
 });
 
-Artists = L.geoJson.ajax("assets/data.geojson",{
+Artists = L.geoJson.ajax("data.geojson",{
     attribution: 'Data: Billboard, Map: Ray McCloskey',
     pointToLayer: function (feature, x){
       var marker = L.marker(x, { icon: starIcon });
@@ -201,7 +201,7 @@ function updateArtistHighlight() {
 }
 artistSearch.addEventListener('input', updateArtistHighlight);
 
-States = L.geoJson.ajax("assets/USStates.geojson",{
+States = L.geoJson.ajax("USStates.geojson",{
   
     style: styleState
 });
