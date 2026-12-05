@@ -1,0 +1,708 @@
+{
+   "type": "FeatureCollection",
+   "features": [
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -83.388611,35.759444 ]
+    },
+    "properties": {
+    "Rank":1,
+    "Name":"Dolly Parton",
+    "Birthplace":"Pittman Center",
+    "State":"Tennessee"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -92.279167,33.870000 ]
+    },
+    "properties": {
+    "Rank":2,
+    "Name":"Johnny Cash",
+    "Birthplace":"Kingsland",
+    "State":"Arkansas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -97.074167,31.883889 ]
+    },
+    "properties": {
+    "Rank":3,
+    "Name":"Willie Nelson",
+    "Birthplace":"Abbott",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.716111,37.778889 ]
+    },
+    "properties": {
+    "Rank":4,
+    "Name":"Loretta Lynn",
+    "Birthplace":"Butcher Hollow",
+    "State":"Kentucky"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -86.682222,31.749444 ]
+    },
+    "properties": {
+    "Rank":5,
+    "Name":"Hank Williams Sr.",
+    "Birthplace":"Mount Olive",
+    "State":"Alabama"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -94.529444,30.284167 ]
+    },
+    "properties": {
+    "Rank":6,
+    "Name":"George Jones",
+    "Birthplace":"Saratoga",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -95.937222,36.131389 ]
+    },
+    "properties": {
+    "Rank":7,
+    "Name":"Garth Brooks",
+    "Birthplace":"Tulsa",
+    "State":"Oklahoma"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -90.221111,34.432500 ]
+    },
+    "properties": {
+    "Rank":8,
+    "Name":"Charley Pride",
+    "Birthplace":"Sledge",
+    "State":"Mississippi"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -98.572778,29.037222 ]
+    },
+    "properties": {
+    "Rank":9,
+    "Name":"George Strait",
+    "Birthplace":"Poteet",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -119.019444,35.419722 ]
+    },
+    "properties": {
+    "Rank":10,
+    "Name":"Merle Haggard",
+    "Birthplace":"Oildale",
+    "State":"California"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -95.773333,34.925556 ]
+    },
+    "properties": {
+    "Rank":11,
+    "Name":"Reba McEntire",
+    "Birthplace":"McAlester",
+    "State":"Oklahoma"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -78.166667,39.183333 ]
+    },
+    "properties": {
+    "Rank":12,
+    "Name":"Patsy Cline",
+    "Birthplace":"Winchester",
+    "State":"Virginia"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -88.704167,32.374722 ]
+    },
+    "properties": {
+    "Rank":13,
+    "Name":"Jimmie Rodgers",
+    "Birthplace":"Meridian",
+    "State":"Mississippi"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -102.325000,33.917222 ]
+    },
+    "properties": {
+    "Rank":14,
+    "Name":"Waylon Jennings",
+    "Birthplace":"Littlefield",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.403057,36.671687 ]
+    },
+    "properties": {
+    "Rank":15,
+    "Name":"The Carter Family",
+    "Birthplace":"Maces Spring",
+    "State":"Virginia"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -80.368333,34.986389 ]
+    },
+    "properties": {
+    "Rank":16,
+    "Name":"Randy Travis",
+    "Birthplace":"Marshville",
+    "State":"North Carolina"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -85.706389,34.453611 ]
+    },
+    "properties": {
+    "Rank":17,
+    "Name":"Alabama",
+    "Birthplace":"Fort Payne",
+    "State":"Alabama"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.841667,38.463889 ]
+    },
+    "properties": {
+    "Rank":18,
+    "Name":"Keith Whitley",
+    "Birthplace":"Ashland",
+    "State":"Kentucky"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -84.788611,33.376389 ]
+    },
+    "properties": {
+    "Rank":19,
+    "Name":"Alan Jackson",
+    "Birthplace":"Newnan",
+    "State":"Georgia"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -95.365278,29.556667 ]
+    },
+    "properties": {
+    "Rank":20,
+    "Name":"Kenny Rogers",
+    "Birthplace":"Houston",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -83.036667,42.314167 ]
+    },
+    "properties": {
+    "Rank":21,
+    "Name":"Shania Twain",
+    "Birthplace":"Windsor",
+    "State":"Ontario"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.641667,38.463889 ]
+    },
+    "properties": {
+    "Rank":22,
+    "Name":"The Judds",
+    "Birthplace":"Ashland",
+    "State":"Kentucky"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -88.250556,34.239722 ]
+    },
+    "properties": {
+    "Rank":23,
+    "Name":"Tammy Wynette",
+    "Birthplace":"Tremont",
+    "State":"Mississippi"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -84.165556,31.582222 ]
+    },
+    "properties": {
+    "Rank":24,
+    "Name":"Ray Charles",
+    "Birthplace":"Albany",
+    "State":"Georgia"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -96.808889,32.779167 ]
+    },
+    "properties": {
+    "Rank":25,
+    "Name":"The Chicks",
+    "Birthplace":"Dallas",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -93.571111,33.980833 ]
+    },
+    "properties": {
+    "Rank":26,
+    "Name":"Glen Campbell",
+    "Birthplace":"Billstown",
+    "State":"Arkansas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -97.484444,25.930278 ]
+    },
+    "properties": {
+    "Rank":27,
+    "Name":"Kris Kristofferson",
+    "Birthplace":"Brownsville",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -86.741389,37.450278 ]
+    },
+    "properties": {
+    "Rank":28,
+    "Name":"Bill Monroe",
+    "Birthplace":"Rosine",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -84.496944,38.046389 ]
+    },
+    "properties": {
+    "Rank":29,
+    "Name":"Chris Stapleton",
+    "Birthplace":"Lexington",
+    "State":"Kentucky"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -88.955881,39.841422 ]
+    },
+    "properties": {
+    "Rank":30,
+    "Name":"Allison Krauss",
+    "Birthplace":"Decatur",
+    "State":"Illinois"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -96.622222,33.627222 ]
+    },
+    "properties": {
+    "Rank":31,
+    "Name":"Buck Owens",
+    "Birthplace":"Sherman",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -97.443611,35.220833 ]
+    },
+    "properties": {
+    "Rank":32,
+    "Name":"Vince Gill",
+    "Birthplace":"Norman",
+    "State":"Oklahoma"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -104.522778,33.394167 ]
+    },
+    "properties": {
+    "Rank":33,
+    "Name":"John Denver",
+    "Birthplace":"Roswell",
+    "State":"New Mexico"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -94.761100,32.520200 ]
+    },
+    "properties": {
+    "Rank":34,
+    "Name":"Miranda Lambert",
+    "Birthplace":"Longview",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -95.356667,35.743333 ]
+    },
+    "properties": {
+    "Rank":35,
+    "Name":"Carrie Underwood",
+    "Birthplace":"Muskogee",
+    "State":"Oklahoma"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -88.725833,34.259722 ]
+    },
+    "properties": {
+    "Rank":36,
+    "Name":"Elvis Presley",
+    "Birthplace":"Tupelo",
+    "State":"Mississippi"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -86.809444,33.517500 ]
+    },
+    "properties": {
+    "Rank":37,
+    "Name":"Emmylou Harris",
+    "Birthplace":"Birmingham",
+    "State":"Alabama"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.524167,37.276944 ]
+    },
+    "properties": {
+    "Rank":38,
+    "Name":"Dwight Yoakam",
+    "Birthplace":"Pikeville",
+    "State":"Kentucky"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -96.915833,33.472778 ]
+    },
+    "properties": {
+    "Rank":39,
+    "Name":"Gene Autry",
+    "Birthplace":"Tioga",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -83.923200,35.961700 ]
+    },
+    "properties": {
+    "Rank":40,
+    "Name":"The Everly Brothers",
+    "Birthplace":"Knoxville",
+    "State":"Tennessee"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -75.946667,40.334167 ]
+    },
+    "properties": {
+    "Rank":41,
+    "Name":"Taylor Swift",
+    "Birthplace":"West Reading",
+    "State":"Pennsylvania"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -83.807222,36.245833 ]
+    },
+    "properties": {
+    "Rank":42,
+    "Name":"Roy Acuff",
+    "Birthplace":"Maynardville",
+    "State":"Tennessee"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -96.630278,31.307500 ]
+    },
+    "properties": {
+    "Rank":43,
+    "Name":"Bob Wills",
+    "Birthplace":"Kosse",
+    "State":"Texas"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -91.865000,36.737222 ]
+    },
+    "properties": {
+    "Rank":44,
+    "Name":"Porter Wagoner",
+    "Birthplace":"West Plains",
+    "State":"Missouri"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -84.269722,36.010278 ]
+    },
+    "properties": {
+    "Rank":45,
+    "Name":"The Oak Ridge Boys",
+    "Birthplace":"Oak Ridge",
+    "State":"Tennessee"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -86.774444,35.962222 ]
+    },
+    "properties": {
+    "Rank":46,
+    "Name":"Brooks & Dunn",
+    "Birthplace":"Nashville",
+    "State":"Tennessee"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -90.636667,34.371389 ]
+    },
+    "properties": {
+    "Rank":47,
+    "Name":"Conway Twitty",
+    "Birthplace":"Friars Point",
+    "State":"Mississippi"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -112.186389,33.538611 ]
+    },
+    "properties": {
+    "Rank":48,
+    "Name":"Marty Robbins",
+    "Birthplace":"Glendale",
+    "State":"Arizona"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -83.923200,35.961700 ]
+    },
+    "properties": {
+    "Rank":49,
+    "Name":"Kenny Chesney",
+    "Birthplace":"Knoxville",
+    "State":"Tennessee"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -102.650000,32.718611 ]
+    },
+    "properties": {
+    "Rank":50,
+    "Name":"Tanya Tucker",
+    "Birthplace":"Seminole",
+    "State":"Texas"
+    }
+  },
+
+
+{ "type": "Feature", "properties": { "Rank": "51", "Name": "Charlie Daniels", "Birthplace": "Wilmington", "State": "North Carolina", "Latitude": 34.21, "Longitude": -77.886667 }, "geometry": { "type": "Point", "coordinates": [ -77.886667, 34.21 ] } },
+{ "type": "Feature", "properties": { "Rank": "52", "Name": "Tim McGraw", "Birthplace": "Delhi  ", "State": "Louisiana", "Latitude": 32.453611, "Longitude": -91.496111 }, "geometry": { "type": "Point", "coordinates": [ -91.496111, 32.453611 ] } },
+{ "type": "Feature", "properties": { "Rank": "53", "Name": "Brad Paisley", "Birthplace": "Glen Dale", "State": "West Virginia", "Latitude": 39.948611, "Longitude": -80.755 }, "geometry": { "type": "Point", "coordinates": [ -80.755, 39.948611 ] } },
+{ "type": "Feature", "properties": { "Rank": "54", "Name": "Luke Combs", "Birthplace": "Huntersville", "State": "North Carolina", "Latitude": 35.406111, "Longitude": -80.871667 }, "geometry": { "type": "Point", "coordinates": [ -80.871667, 35.406111 ] } },
+{ "type": "Feature", "properties": { "Rank": "55", "Name": "Linda Ronstadt", "Birthplace": "Tucson", "State": "Arizona", "Latitude": 32.221944, "Longitude": -110.971389 }, "geometry": { "type": "Point", "coordinates": [ -110.971389, 32.221944 ] } },
+{ "type": "Feature", "properties": { "Rank": "56", "Name": "Eric Church", "Birthplace": "Granite Falls", "State": "North Carolina", "Latitude": 35.796944, "Longitude": -81.423889 }, "geometry": { "type": "Point", "coordinates": [ -81.423889, 35.796944 ] } },
+{ "type": "Feature", "properties": { "Rank": "57", "Name": "Hank Williams Jr.", "Birthplace": "Shreveport", "State": "Louisiana", "Latitude": 32.463889, "Longitude": -93.794444 }, "geometry": { "type": "Point", "coordinates": [ -93.654444, 32.463889 ] } },
+{ "type": "Feature", "properties": { "Rank": "58", "Name": "Charlie Rich", "Birthplace": "Colt ", "State": "Arkansas", "Latitude": 35.128056, "Longitude": -90.813611 }, "geometry": { "type": "Point", "coordinates": [ -90.813611, 35.128056 ] } },
+{ "type": "Feature", "properties": { "Rank": "59", "Name": "The Louvin Brothers", "Birthplace": "Section", "State": "Alabama", "Latitude": 34.578056, "Longitude": -85.988056 }, "geometry": { "type": "Point", "coordinates": [ -85.988056, 34.578056 ] } },
+{ "type": "Feature", "properties": { "Rank": "60", "Name": "Roger Miller", "Birthplace": "Fort Worth", "State": "Texas", "Latitude": 32.756389, "Longitude": -97.3325 }, "geometry": { "type": "Point", "coordinates": [ -97.3325, 32.756389 ] } },
+{ "type": "Feature", "properties": { "Rank": "61", "Name": "Jerry Lee Lewis", "Birthplace": "Ferriday", "State": "Louisiana", "Latitude": 31.630556, "Longitude": -91.556667 }, "geometry": { "type": "Point", "coordinates": [ -91.556667, 31.630556 ] } },
+{ "type": "Feature", "properties": { "Rank": "62", "Name": "Kitty Wells", "Birthplace": "Nashville", "State": "Tennessee", "Latitude": 36.362222, "Longitude": -86.374444 }, "geometry": { "type": "Point", "coordinates": [ -86.674444, 36.162222 ] } },
+{ "type": "Feature", "properties": { "Rank": "63", "Name": "Ray Price", "Birthplace": "Wood County", "State": "Texas", "Latitude": 32.78, "Longitude": -95.38 }, "geometry": { "type": "Point", "coordinates": [ -95.38, 32.78 ] } },
+{ "type": "Feature", "properties": { "Rank": "64", "Name": "Ronnie Milsap", "Birthplace": "Robbinsville", "State": "North Carolina", "Latitude": 35.321667, "Longitude": -83.809444 }, "geometry": { "type": "Point", "coordinates": [ -83.809444, 35.321667 ] } },
+{ "type": "Feature", "properties": { "Rank": "65", "Name": "Toby Keith", "Birthplace": "Clinton", "State": "Oklahoma", "Latitude": 35.506667, "Longitude": -98.970556 }, "geometry": { "type": "Point", "coordinates": [ -98.970556, 35.506667 ] } },
+{ "type": "Feature", "properties": { "Rank": "66", "Name": "Jerry Reed", "Birthplace": "Atlanta", "State": "Georgia", "Latitude": 33.748889, "Longitude": -84.39 }, "geometry": { "type": "Point", "coordinates": [ -84.39, 33.748889 ] } },
+{ "type": "Feature", "properties": { "Rank": "67", "Name": "Linda Martell", "Birthplace": "Leesville", "State": "South Carolina", "Latitude": 33.918056, "Longitude": -81.513333 }, "geometry": { "type": "Point", "coordinates": [ -81.513333, 33.918056 ] } },
+{ "type": "Feature", "properties": { "Rank": "68", "Name": "Statler Brothers", "Birthplace": "Staunton", "State": "Virginia", "Latitude": 38.158056, "Longitude": -79.076389 }, "geometry": { "type": "Point", "coordinates": [ -79.076389, 38.158056 ] } },
+{ "type": "Feature", "properties": { "Rank": "69", "Name": "Clint Black", "Birthplace": "Long Branch", "State": "New Jersey", "Latitude": 40.295372, "Longitude": -73.989899 }, "geometry": { "type": "Point", "coordinates": [ -73.989899, 40.295372 ] } },
+{ "type": "Feature", "properties": { "Rank": "70", "Name": "Brenda Lee", "Birthplace": "Decatur", "State": "Georgia", "Latitude": 33.771389, "Longitude": -84.297778 }, "geometry": { "type": "Point", "coordinates": [ -84.297778, 33.771389 ] } },
+{ "type": "Feature", "properties": { "Rank": "71", "Name": "Keith Urban", "Birthplace": "Whangārei", "State": "New Zealand", "Latitude": -35.725, "Longitude": 174.323611 }, "geometry": { "type": "Point", "coordinates": [ 174.323611, -35.725 ] } },
+{ "type": "Feature", "properties": { "Rank": "72", "Name": "Trisha Yearwood", "Birthplace": "Monticello", "State": "Georgia", "Latitude": 33.303333, "Longitude": -83.685833 }, "geometry": { "type": "Point", "coordinates": [ -83.685833, 33.303333 ] } },
+{ "type": "Feature", "properties": { "Rank": "73", "Name": "Blake Shelton", "Birthplace": "Ada", "State": "Oklahoma", "Latitude": 34.763611, "Longitude": -96.668333 }, "geometry": { "type": "Point", "coordinates": [ -96.668333, 34.763611 ] } },
+{ "type": "Feature", "properties": { "Rank": "74", "Name": "Martina Mcbride", "Birthplace": "Sharon ", "State": "Kansas", "Latitude": 37.25, "Longitude": -98.4175 }, "geometry": { "type": "Point", "coordinates": [ -98.4175, 37.25 ] } },
+{ "type": "Feature", "properties": { "Rank": "75", "Name": "Freddy Fender", "Birthplace": "San Benito", "State": "Texas", "Latitude": 26.136667, "Longitude": -97.635833 }, "geometry": { "type": "Point", "coordinates": [ -97.635833, 26.136667 ] } },
+{ "type": "Feature", "properties": { "Rank": "76", "Name": "Don Williams", "Birthplace": "Floydada", "State": "Texas", "Latitude": 33.983611, "Longitude": -101.336667 }, "geometry": { "type": "Point", "coordinates": [ -101.336667, 33.983611 ] } },
+{ "type": "Feature", "properties": { "Rank": "77", "Name": "Barbara Mandrell", "Birthplace": "Houston", "State": "Texas", "Latitude": 29.756667, "Longitude": -95.365278 }, "geometry": { "type": "Point", "coordinates": [ -95.365278, 29.756667 ] } },
+{ "type": "Feature", "properties": { "Rank": "78", "Name": "Eddy Arnold", "Birthplace": "Henderson", "State": "Tennessee", "Latitude": 35.443056, "Longitude": -88.644444 }, "geometry": { "type": "Point", "coordinates": [ -88.644444, 35.443056 ] } },
+{ "type": "Feature", "properties": { "Rank": "79", "Name": "Morgan Wallen", "Birthplace": "Sneedville", "State": "Tennessee", "Latitude": 36.531944, "Longitude": -83.214167 }, "geometry": { "type": "Point", "coordinates": [ -83.214167, 36.531944 ] } },
+{ "type": "Feature", "properties": { "Rank": "80", "Name": "Roy Clark", "Birthplace": "Meherrin", "State": "Virginia", "Latitude": 37.103333, "Longitude": -78.366667 }, "geometry": { "type": "Point", "coordinates": [ -78.366667, 37.103333 ] } },
+{ "type": "Feature", "properties": { "Rank": "81", "Name": "Ernest Tubb", "Birthplace": "Crisp", "State": "Texas", "Latitude": 32.398056, "Longitude": -96.581111 }, "geometry": { "type": "Point", "coordinates": [ -96.581111, 32.398056 ] } },
+{ "type": "Feature", "properties": { "Rank": "82", "Name": "Faith Hill", "Birthplace": "Ridgeland", "State": "Mississippi", "Latitude": 32.42, "Longitude": -90.125 }, "geometry": { "type": "Point", "coordinates": [ -90.125, 32.42 ] } },
+{ "type": "Feature", "properties": { "Rank": "83", "Name": "Deford Bailey", "Birthplace": "Smith County", "State": "Tennessee", "Latitude": 36.25, "Longitude": -85.96 }, "geometry": { "type": "Point", "coordinates": [ -85.96, 36.25 ] } },
+{ "type": "Feature", "properties": { "Rank": "84", "Name": "Patty Loveless", "Birthplace": "Pikeville", "State": "Kentucky", "Latitude": 37.476944, "Longitude": -82.524167 }, "geometry": { "type": "Point", "coordinates": [ -82.524167, 37.476944 ] } },
+{ "type": "Feature", "properties": { "Rank": "85", "Name": "Travis Tritt", "Birthplace": "Marietta", "State": "Georgia", "Latitude": 33.953333, "Longitude": -84.540556 }, "geometry": { "type": "Point", "coordinates": [ -84.540556, 33.953333 ] } },
+{ "type": "Feature", "properties": { "Rank": "86", "Name": "John Anderson", "Birthplace": "Apopka", "State": "Florida", "Latitude": 28.701667, "Longitude": -81.531667 }, "geometry": { "type": "Point", "coordinates": [ -81.531667, 28.701667 ] } },
+{ "type": "Feature", "properties": { "Rank": "87", "Name": "Faron Young", "Birthplace": "Shreveport", "State": "Louisiana", "Latitude": 32.463889, "Longitude": -93.794444 }, "geometry": { "type": "Point", "coordinates": [ -93.794444, 32.463889 ] } },
+{ "type": "Feature", "properties": { "Rank": "88", "Name": "Ricky Skaggs", "Birthplace": "Cordell", "State": "Kentucky", "Latitude": 38.06, "Longitude": -82.73 }, "geometry": { "type": "Point", "coordinates": [ -82.73, 38.06 ] } },
+{ "type": "Feature", "properties": { "Rank": "89", "Name": "Kacey Musgraves", "Birthplace": "Sulpher Springs", "State": "Texas", "Latitude": 33.134167, "Longitude": -95.601944 }, "geometry": { "type": "Point", "coordinates": [ -95.601944, 33.134167 ] } },
+{ "type": "Feature", "properties": { "Rank": "90", "Name": "The Mavericks", "Birthplace": "Miami", "State": "Florida", "Latitude": 25.774167, "Longitude": -80.193611 }, "geometry": { "type": "Point", "coordinates": [ -80.193611, 25.774167 ] } },
+{ "type": "Feature", "properties": { "Rank": "91", "Name": "Darius Rucker", "Birthplace": "Charleston", "State": "South Carolina", "Latitude": 32.813889, "Longitude": -79.931944 }, "geometry": { "type": "Point", "coordinates": [ -79.931944, 32.813889 ] } },
+{ "type": "Feature", "properties": { "Rank": "92", "Name": "Vern Gosdin", "Birthplace": "Woodland", "State": "Alabama", "Latitude": 33.373611, "Longitude": -85.3975 }, "geometry": { "type": "Point", "coordinates": [ -85.3975, 33.373611 ] } },
+{ "type": "Feature", "properties": { "Rank": "93", "Name": "Rascal Flatts", "Birthplace": "Nashville", "State": "Tennessee", "Latitude": 36.162222, "Longitude": -86.774444 }, "geometry": { "type": "Point", "coordinates": [ -86.774444, 36.162222 ] } },
+{ "type": "Feature", "properties": { "Rank": "94", "Name": "Tennessee Ernie Ford", "Birthplace": "Bristol", "State": "Tennessee", "Latitude": 36.583333, "Longitude": -82.183333 }, "geometry": { "type": "Point", "coordinates": [ -82.183333, 36.583333 ] } },
+{ "type": "Feature", "properties": { "Rank": "95", "Name": "Mel Tillis", "Birthplace": "Tampa", "State": "Florida", "Latitude": 27.945, "Longitude": -82.458333 }, "geometry": { "type": "Point", "coordinates": [ -82.458333, 27.945 ] } },
+{ "type": "Feature", "properties": { "Rank": "96", "Name": "Luke Bryan", "Birthplace": "Edison", "State": "Georgia", "Latitude": 31.560833, "Longitude": -84.738056 }, "geometry": { "type": "Point", "coordinates": [ -84.738056, 31.560833 ] } },
+{ "type": "Feature", "properties": { "Rank": "97", "Name": "Dottie West", "Birthplace": "Frog Pond", "State": "Tennessee", "Latitude": 36.543, "Longitude": -85.9733 }, "geometry": { "type": "Point", "coordinates": [ -85.9733, 36.543 ] } },
+{ "type": "Feature", "properties": { "Rank": "98", "Name": "Earl Thomas Conley", "Birthplace": "Portsmouth", "State": "Ohio", "Latitude": 38.739444, "Longitude": -82.944444 }, "geometry": { "type": "Point", "coordinates": [ -82.944444, 38.739444 ] } },
+{ "type": "Feature", "properties": { "Rank": "99", "Name": "Maren Morris", "Birthplace": "Arlington ", "State": "Texas", "Latitude": 32.705, "Longitude": -97.122778 }, "geometry": { "type": "Point", "coordinates": [ -97.122778, 32.705 ] } },
+{ "type": "Feature", "properties": { "Rank": "100", "Name": "Brothers Osborne", "Birthplace": "Deale", "State": "Maryland", "Latitude": 38.791667, "Longitude": -76.538889 }, "geometry": { "type": "Point", "coordinates": [ -76.538889, 38.791667 ] } }
+]
+}
+ 
