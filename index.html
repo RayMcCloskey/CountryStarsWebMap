@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset=utf-8 />
+<title>Music Genre Map</title>
+<meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<style>
+  body {
+    margin:0;
+    padding:0;
+    font-family: sans-serif;
+    background-color: #d8cbd6;
+    }
+
+  h1 {
+    padding: 8px 10px;
+    margin: 0 0 12px;
+    background: rgba(255,121,0,0.8);
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    border-radius: 3px;
+    color: whitesmoke;
+    font-size: 1.5em;
+    }
+
+  #map {
+    width: 100%;
+    height: 540px;
+   }
+
+  .map-column {
+    position: relative;
+  }
+
+  .text-column {
+    border: 2px solid black;
+    padding: 5px;
+  }
+
+  .title {
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .buffer-row {
+    height: 16px;
+  }
+
+  .artist-search-highlight {
+    background-color: #ff7900;
+    -webkit-mask-image: url("star-fill.svg");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    mask-image: url("star-fill.svg");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+  }
+
+    #map {
+    width: 100%;
+    height: 540px;
+    border: 2px solid black;
+  }
+
+  .state-legend {
+    padding: 10px 12px;
+    background: white;
+    border: 2px solid rgba(0, 0, 0, 0.5);
+  }
+
+  .state-legend strong {
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .state-legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 4px;
+  }
+
+  .state-legend-swatch {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    border: 1px solid #777;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="row buffer-row" aria-hidden="true"></div>
+  <div class="row">
+    <div class="col-sm-3 text-column">
+      <style>
+        p {
+          font-size: 14px;
+          line-height: 1.5;
+        }
+      </style>
+      <h1>Country Music Stars</h1>
+      <label for="artist-search">Search artists</label>
+      <input id="artist-search" class="form-control" type="search" placeholder="Type an artist name">
+      <p>
+        This is a map of the top 50 country music stars according to Billboard. Hover over an icon to view their name, birthplace (or origin), and rank. Click on a star to visit their Wikipedia page. Birthplace information is according to Wikipedia.
+      </p>
+      <a href="https://www.billboard.com/lists/best-country-singers/" target="_blank">View the Billboard List</a>
+    </div>
+    <div class="col-sm-9 map-column">
+      <div id="map"></div>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-ajax/2.1.0/leaflet.ajax.min.js"></script>
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<script>
+console.log("hello world!");
+    var map = L.map('map', {
+        center: [39.5, -95.3],
+        zoom: 4,
+        maxZoom: 8
+    });
+
+    var Esri_WorldGrayCanvas = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+	attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ',
+	maxZoom: 16
+}).addTo(map);
+
+var artistCounts = {};
+
+function getStateColor(feature) {
+    var count = artistCounts[feature.properties.shapeName] || 0;
+    return count === 0 ? "#f1eef6" :
+        count <= 2 ? "#d7b5d8" :
+        count <= 5 ? "#df65b0" : 
+        count <= 7 ? "#dd1c77" : "#980043"
+}
+
+function styleState(feature) {
+    return {
+      color: "black",
+      weight: 1,
+      fillColor: getStateColor(feature),
+      fillOpacity: 0.7
+    };
+}
+
+var starIcon = L.icon({
+    iconUrl: "star-fill.svg",
+    iconSize: [16, 16],
+    iconAnchor: [8, 8]
+});
+
+var highlightedStarIcon = L.divIcon({
+    className: 'artist-search-highlight',
+    iconSize: [16, 16],
+    iconAnchor: [8, 8]
+});
+
+Artists = L.geoJson.ajax("assets/data.geojson",{
+    attribution: 'Data: Billboard, Map: Ray McCloskey',
+    pointToLayer: function (feature, x){
+      var marker = L.marker(x, { icon: starIcon });
+      marker.on('mouseover', function () {
+        marker.setIcon(highlightedStarIcon);
+      });
+      marker.on('mouseout', updateArtistHighlight);
+      marker.on('click', function () {
+        var name = encodeURIComponent(feature.properties.Name.replace(/ /g, '_'));
+        window.open('https://en.wikipedia.org/wiki/' + name, '_blank', 'noopener');
+      });
+      return marker.bindTooltip(
+         '<strong>' + feature.properties.Name + '</strong><br />Birthplace: ' + feature.properties.Birthplace + '<br />Rank: ' + feature.properties.Rank
+      );
+    }
+});
+
+var artistSearch = document.getElementById("artist-search");
+function updateArtistHighlight() {
+    var query = artistSearch.value.trim().toLowerCase();
+    var canHighlight = query.length >= 3;
+    Artists.eachLayer(function (artist) {
+      var name = String(artist.feature.properties.Name || '').toLowerCase();
+      artist.setIcon(canHighlight && name.indexOf(query) !== -1 ? highlightedStarIcon : starIcon);
+    });
+}
+artistSearch.addEventListener('input', updateArtistHighlight);
+
+States = L.geoJson.ajax("assets/USStates.geojson",{
+  
+    style: styleState
+});
+Artists.on('data:loaded', function () {
+    Artists.eachLayer(function (artist) {
+      var state = artist.feature.properties.State;
+      artistCounts[state] = (artistCounts[state] || 0) + 1;
+    });
+    States.setStyle(styleState);
+    updateArtistHighlight();
+});
+Artists.addTo(map);
+States.addTo(map);
+var stateLegend = L.control({ position: "bottomleft" });
+
+  stateLegend.onAdd = function () {
+    var div = L.DomUtil.create("div", "state-legend");
+
+    div.innerHTML =
+      "<strong>States</strong>" +
+      '<div class="state-legend-item"><span class="state-legend-swatch" style="background:#f1eef6"></span>0</div>' +
+      '<div class="state-legend-item"><span class="state-legend-swatch" style="background:#d7b5d8"></span>1–2</div>' +
+      '<div class="state-legend-item"><span class="state-legend-swatch" style="background:#df65b0"></span>3–5</div>' +
+      '<div class="state-legend-item"><span class="state-legend-swatch" style="background:#dd1c77"></span>6–7</div>' +
+      '<div class="state-legend-item"><span class="state-legend-swatch" style="background:#980043"></span>8+</div>';
+
+    return div;
+  };
+
+  stateLegend.addTo(map);
+</script>
+</body>
+</html>
